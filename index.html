@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#101820">
+<title>DN Lite — 训练场</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    width: 100%; height: 100%; margin: 0; overflow: hidden;
+    background: #101820; -webkit-tap-highlight-color: transparent;
+  }
+  #game-canvas, #game-hud-canvas {
+    position: fixed; inset: 0; width: 100%; height: 100%; display: block;
+  }
+  #game-canvas { z-index: 0; touch-action: none; outline: none; }
+  #game-hud-canvas { z-index: 2; pointer-events: none; }
+</style>
+</head>
+<body>
+  <canvas id="game-hud-canvas" aria-hidden="true"></canvas>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
